@@ -1,0 +1,7 @@
+streamlit
+pandas
+requests
+plotly
+stix2
+scikit-learn
+reportlab
