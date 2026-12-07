@@ -1,0 +1,18 @@
+[
+  {
+    "kind": "ip",
+    "indicator": "192.0.2.10"
+  },
+  {
+    "kind": "domain",
+    "indicator": "example.org"
+  },
+  {
+    "kind": "url",
+    "indicator": "https://example.org/demo"
+  },
+  {
+    "kind": "email",
+    "indicator": "demo@example.org"
+  }
+]
